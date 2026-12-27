@@ -59,3 +59,19 @@ Do not show numbers on the left side of the window (it is horrible when copy-pas
 ## confirm ##
 confirm: Display a confirmation dialog when closing an unsaved file.
 > set confirm
+
+
+## mouse ##
+These characters in the 'mouse' option tell in which situations the mouse will be used by Vim:                                                                                                                                                                                                           
+
+                n       Normal mode
+                v       Visual mode
+                i       Insert mode
+                c       Command-line mode
+                h       all previous modes when in a help file
+                a       all previous modes 
+                r       for |hit-enter| prompt
+                
+The default for 'mouse' is empty, the mouse is not used.
+> set mouse=r
+
